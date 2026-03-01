@@ -1,0 +1,48 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B0F17;
+  --color-navy-light: #121824;
+  --color-electric: #1E90FF;
+  --color-text-primary: #E6E6E6;
+  --color-text-secondary: #A0A0A0;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-navy);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Custom utilities for grain and glow */
+.bg-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+}
+
+.glow-electric {
+  box-shadow: 0 0 20px rgba(30, 144, 255, 0.2);
+}
+
+.glow-electric-hover:hover {
+  box-shadow: 0 0 30px rgba(30, 144, 255, 0.4);
+}
+
+.text-glow {
+  text-shadow: 0 0 15px rgba(30, 144, 255, 0.4);
+}
+
+.radial-glow-bg {
+  background: radial-gradient(circle at center, rgba(30, 144, 255, 0.15) 0%, transparent 70%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
